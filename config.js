@@ -10,10 +10,7 @@ window.SITE = {
   dateEn: "December 2026",
   dateTh: "ธันวาคม 2569",
   year: "2026",
-  // Leave licence as null to show the present terms: free to share, but not for sale.
-  // To use a Creative Commons licence instead, for example:
-  // licence: { name: "CC BY-NC 4.0", url: "https://creativecommons.org/licenses/by-nc/4.0/" },
-  licence: null,
+  licence: { name: "CC BY-NC 4.0", url: "https://creativecommons.org/licenses/by-nc/4.0/" },
   aiModel: "Claude",
   feedback: "https://docs.google.com/spreadsheets/d/1AOggIV3_PPoTw9wPQUci1lS4cuLtED6yl-BxJR67j5g",
   // [pages, size in MB] of each PDF: the book, and its Problems and Solutions book

@@ -16,6 +16,8 @@ Four free books, each with a companion book of problems and solutions, in Thai a
 **การใช้ AI / Use of AI.** เนื้อหาเขียนโดย Claude ของบริษัท Anthropic ภายใต้การกำกับของบรรณาธิการ กิตติวิทย์ มาแทน ภาควิชาฟิสิกส์ คณะวิทยาศาสตร์ มหาวิทยาลัยมหิดล อาจยังมีที่ผิดหลงเหลืออยู่
 The text was written by Claude, an AI model made by Anthropic, under the direction of the editor, Kittiwit Matan, Department of Physics, Faculty of Science, Mahidol University. Mistakes may remain.
 
-**เงื่อนไขการใช้ / Terms.** แจกจ่ายต่อได้โดยเสรี แต่ห้ามนำไปจำหน่าย / Free to share, but not for sale.
+**สัญญาอนุญาต / Licence.** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) ไม่ครอบคลุมข้อสอบต้นฉบับของการแข่งขัน / The licence does not cover the original olympiad papers.
+
+หนังสือชุดนี้เป็นความริเริ่มของบรรณาธิการเอง ไม่ใช่เอกสารทางการของ สอวน. หรือ สสวท. / The books are the editor's own initiative, not an official publication of POSN or IPST.
 
 **แจ้งที่ผิด / Report a mistake:** [แผ่นงานรายงาน / feedback sheet](https://docs.google.com/spreadsheets/d/1AOggIV3_PPoTw9wPQUci1lS4cuLtED6yl-BxJR67j5g)
