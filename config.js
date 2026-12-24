@@ -4,7 +4,7 @@ window.SITE = {
   repo: "kitmatan/physics-olympiad-notes",
   // Set to true once the release with the 16 PDFs is public.
   // Until then the page shows a draft notice and the download buttons are off.
-  live: false,
+  live: true,
   // The release is tagged "v" + version, e.g. v1.2.
   version: "1.2",
   dateEn: "December 2026",
