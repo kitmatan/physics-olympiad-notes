@@ -124,4 +124,7 @@ let saved;try{saved=localStorage.getItem('lang')}catch{}
 if(saved=='en'||saved=='th')set(saved);fromHash();addEventListener('hashchange',fromHash);
 $('lang').addEventListener('click',()=>{const l=R.dataset.l=='th'?'en':'th';set(l);if(/^#(th|en)$/.test(location.hash))location.hash=l});
 }
-</script></body></html>
+</script>
+<!-- Counts page views without cookies: https://www.goatcounter.com -->
+<script data-goatcounter="https://kitmatan.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
